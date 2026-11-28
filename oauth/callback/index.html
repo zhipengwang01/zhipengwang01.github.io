@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Tesla OAuth Callback</title></head>
+<body>
+<h1>Tesla OAuth Callback</h1>
+<p>Authorization code:</p>
+<pre id="code">(none)</pre>
+<script>
+  var params = new URLSearchParams(window.location.search);
+  var code = params.get('code');
+  document.getElementById('code').textContent = code ? code : '(no code parameter in URL)';
+</script>
+</body>
+</html>
